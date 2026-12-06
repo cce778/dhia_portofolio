@@ -1,0 +1,484 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f3ec">
+<meta name="description" content="Personal Portfolio Dhia Atika Nesha">
+<title>Personal Portfolio | Dhia Atika Nesha</title>
+
+<style>
+:root {
+    --bg: #f8f3ec;
+    --card: #fffaf4;
+    --soft: #eee3d7;
+    --brown: #795b48;
+    --text: #44352c;
+    --muted: #75665b;
+    --accent: #b58b6a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* NAVBAR */
+header {
+    background: var(--card);
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 12px #00000008;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--brown);
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--accent);
+}
+
+/* HOME */
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 10%;
+    gap: 50px;
+}
+
+.home-text {
+    max-width: 570px;
+}
+
+.home-text h3 {
+    color: var(--accent);
+    font-size: 19px;
+}
+
+.home-text h1 {
+    font-size: clamp(36px, 5vw, 55px);
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.home-text p {
+    color: var(--muted);
+    line-height: 1.9;
+}
+
+.home img {
+    width: 290px;
+    height: 350px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 25px;
+    box-shadow: 15px 15px 0 var(--soft);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 25px;
+    background: var(--brown);
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: var(--accent);
+    transform: translateY(-3px);
+}
+
+/* GENERAL SECTION */
+section {
+    padding: 80px 10%;
+}
+
+.title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.subtitle {
+    text-align: center;
+    color: var(--muted);
+    margin-top: -28px;
+    margin-bottom: 35px;
+}
+
+/* ABOUT */
+.about {
+    background: var(--soft);
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--muted);
+    line-height: 2;
+}
+
+/* SKILLS */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.skill {
+    background: var(--card);
+    padding: 18px 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #00000008;
+    font-weight: 600;
+    transition: .3s;
+}
+
+.skill:hover {
+    transform: translateY(-5px);
+    color: var(--brown);
+}
+
+/* PORTFOLIO */
+.portfolio {
+    background: var(--soft);
+}
+
+.project-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.project {
+    background: var(--card);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px #00000008;
+    transition: .3s;
+}
+
+.project:hover {
+    transform: translateY(-7px);
+}
+
+.project img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.project h3 {
+    padding: 15px 18px 5px;
+}
+
+.project p {
+    padding: 0 18px 22px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* CONTACT */
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: var(--muted);
+    margin-bottom: 8px;
+}
+
+.contact a:not(.btn) {
+    color: var(--brown);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background: var(--brown);
+    color: white;
+    text-align: center;
+    padding: 22px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 5%;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .home {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 55px 7%;
+        gap: 35px;
+    }
+
+    .home img {
+        width: 220px;
+        height: 270px;
+    }
+
+    .home-text h1 {
+        font-size: 38px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    .title {
+        font-size: 27px;
+    }
+
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+
+    .project img {
+        height: 230px;
+    }
+}
+
+@media (max-width: 380px) {
+    nav {
+        gap: 9px;
+    }
+
+    nav a {
+        font-size: 11px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">MyPortfolio.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="home" id="home">
+
+    <div class="home-text">
+        <h3>Hello, Welcome to My Portfolio!</h3>
+
+        <h1>I'm Dhia Atika Nesha</h1>
+
+        <p>
+            Saya seorang pelajar kreatif yang memiliki
+            ketertarikan dalam bidang desain grafis,
+            fotografi, dan multimedia. Saya senang
+            menciptakan karya kreatif dan terus
+            mengembangkan kemampuan saya.
+        </p>
+
+        <a href="#portfolio" class="btn">
+            Lihat Karya Saya
+        </a>
+    </div>
+
+    <img
+        src="https://i.ibb.co/BKG1dkDD/IMG-20261202-WA0012.jpg"
+        alt="Foto Profil Dhia Atika Nesha"
+    >
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <h2 class="title">About Me</h2>
+
+    <p>
+        Halo! Perkenalkan, nama saya Dhia Atika Nesha.
+        Saya adalah seorang pelajar yang tertarik dengan
+        dunia desain dan kreativitas. Saya senang mempelajari
+        hal baru, membuat desain visual, serta mengembangkan
+        kemampuan di bidang multimedia dan teknologi.
+        Melalui website ini, saya ingin memperkenalkan
+        diri dan menampilkan beberapa hasil karya saya.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <h2 class="title">My Skills</h2>
+
+    <p class="subtitle">
+        Beberapa kemampuan yang saya pelajari.
+    </p>
+
+    <div class="skills-container">
+        <div class="skill">Graphic Design</div>
+        <div class="skill">Photography</div>
+        <div class="skill">Video Editing</div>
+    </div>
+
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+
+    <h2 class="title">My Portfolio</h2>
+
+    <p class="subtitle">
+        Berikut beberapa karya yang pernah saya buat.
+    </p>
+
+    <div class="project-container">
+
+        <div class="project">
+            <img
+                src="https://i.ibb.co/ycKxw34t/IMG-20261202-WA0011.jpg"
+                alt="Desain UMKM Lokal"
+                loading="lazy"
+            >
+
+            <h3>UMKM Lokal</h3>
+
+            <p>
+                Proyek desain visual dan promosi
+                untuk usaha mikro kecil menengah.
+            </p>
+        </div>
+
+        <div class="project">
+            <img
+                src="https://i.ibb.co/cXJyq7pX/IMG-20261202-WA0009.jpg"
+                alt="Desain Love Stitch"
+                loading="lazy"
+            >
+
+            <h3>Love Stitch</h3>
+
+            <p>
+                Desain branding dan identitas visual
+                untuk usaha jahit dan fashion.
+            </p>
+        </div>
+
+        <div class="project">
+            <img
+                src="https://i.ibb.co/BKG1dkDD/IMG-20261202-WA0012.jpg"
+                alt="Personal Photography"
+                loading="lazy"
+            >
+
+            <h3>Personal Photography</h3>
+
+            <p>
+                Dokumentasi foto dan koleksi
+                visual pribadi.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <h2 class="title">Contact Me</h2>
+
+    <p>
+        Ingin bekerja sama atau mengenal saya lebih jauh?
+    </p>
+
+    <p>
+        Email:
+        <a href="mailto:emailkamu@gmail.com">
+            emailkamu@gmail.com
+        </a>
+    </p>
+
+    <p>
+        Instagram:
+        <a href="https://instagram.com/usernamekamu"
+           target="_blank" rel="noopener">
+            @usernamekamu
+        </a>
+    </p>
+
+    <a href="mailto:emailkamu@gmail.com" class="btn">
+        Hubungi Saya
+    </a>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>
+        © 2026 My Personal Portfolio |
+        Created by Dhia Atika Nesha
+    </p>
+</footer>
+
+</body>
+</html>
