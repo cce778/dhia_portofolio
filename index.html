@@ -4,198 +4,607 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Dhia Atika Nesha | Portfolio</title>
+<title>Dhia Atika Nesha | Personal Portfolio</title>
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{
- font-family:Arial,sans-serif;
- background:#fffaf5;
- color:#59483f;
- line-height:1.7;
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --cream: #fffaf6;
+  --pink: #f5e3dc;
+  --brown: #795b52;
+  --text: #66534c;
+  --white: #ffffff;
 }
-header{
- padding:22px 8%;
- display:flex;
- justify-content:space-between;
- align-items:center;
- background:#fffaf5;
- position:sticky;top:0;z-index:10;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
-.logo{font-size:20px;font-weight:bold;color:#a66f68}
-nav a{
- text-decoration:none;color:#70574f;
- margin-left:18px;font-size:13px;
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
 }
-.hero{
- min-height:85vh;padding:90px 10%;
- display:flex;flex-direction:column;
- justify-content:center;
- background:linear-gradient(135deg,#f9e9df,#f8dcd8,#fff5eb);
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
-.hero small{letter-spacing:3px;color:#a66f68}
-.hero h1{
- font-family:Georgia,serif;
- font-size:clamp(42px,8vw,75px);
- line-height:1.15;margin:20px 0;
- color:#79534c;
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,250,246,.95);
+  backdrop-filter: blur(12px);
+  padding: 18px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 15px rgba(80,50,40,.04);
 }
-.hero p{max-width:520px;color:#765f56}
-.btn{
- display:inline-block;margin-top:28px;
- padding:12px 27px;background:#a66f68;
- color:white;text-decoration:none;border-radius:30px;
- width:max-content;
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 23px;
+  font-weight: 700;
+  color: var(--brown);
 }
-section{padding:80px 10%}
-.heading{text-align:center;margin-bottom:40px}
-.heading small{color:#b17b73;letter-spacing:3px}
-.heading h2{
- font-family:Georgia,serif;
- font-size:36px;color:#79534c;
+
+nav {
+  display: flex;
+  gap: 28px;
 }
-.about{
- background:white;border-radius:20px;
- padding:35px;max-width:800px;margin:auto;
- text-align:center;
+
+nav a {
+  font-size: 13px;
+  transition: .3s;
 }
-.gallery{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
- gap:18px;
+
+nav a:hover {
+  color: #c58d82;
 }
-.gallery img{
- width:100%;height:250px;object-fit:cover;
- border-radius:15px;background:#f0ded5;
+
+.menu-btn {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--brown);
+  font-size: 25px;
+  cursor: pointer;
 }
-.project{
- background:white;padding:28px;
- border-radius:16px;margin:15px auto;
- max-width:750px;
+
+section {
+  padding: 90px 9%;
 }
-.project h3{color:#a66f68;margin-bottom:8px}
-.skills{
- display:flex;flex-wrap:wrap;
- justify-content:center;gap:12px;
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--brown);
 }
-.skills span{
- background:#f4e2dc;padding:10px 18px;
- border-radius:30px;font-size:14px;
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
 }
-.contact{
- background:#f6e5df;text-align:center;
+
+.section-title span {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #b99b8e;
+  text-transform: uppercase;
 }
-footer{
- text-align:center;padding:25px;
- background:#795b53;color:white;font-size:13px;
+
+.section-title h2 {
+  font-size: 34px;
+  margin-top: 8px;
 }
-@media(max-width:600px){
- header{padding:15px 5%;flex-wrap:wrap;gap:10px}
- nav a{margin-left:8px;font-size:11px}
- section{padding:60px 7%}
- .hero{padding:75px 8%}
+
+/* HERO */
+
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text .small {
+  letter-spacing: 4px;
+  font-size: 12px;
+  color: #b99b8e;
+}
+
+.hero h1 {
+  font-size: clamp(38px, 6vw, 65px);
+  line-height: 1.2;
+  margin: 18px 0;
+}
+
+.hero h1 span {
+  color: #c58d82;
+}
+
+.hero p {
+  max-width: 490px;
+  color: #88766e;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: var(--brown);
+  color: white;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: #a47b70;
+  transform: translateY(-3px);
+}
+
+.hero-photo {
+  flex: 0 0 330px;
+  text-align: center;
+}
+
+.hero-photo img {
+  width: 290px;
+  height: 370px;
+  object-fit: cover;
+  object-position: center 35%;
+  border-radius: 150px 150px 30px 30px;
+  border: 9px solid white;
+  box-shadow: 0 15px 40px rgba(100,70,60,.13);
+}
+
+/* ABOUT */
+
+.about {
+  background: var(--pink);
+  text-align: center;
+}
+
+.about-content {
+  max-width: 750px;
+  margin: auto;
+}
+
+.about-content p {
+  color: #806c64;
+  font-size: 15px;
+}
+
+/* GALLERY */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.gallery-card {
+  overflow: hidden;
+  border-radius: 15px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(80,50,40,.07);
+  transition: .3s;
+}
+
+.gallery-card:hover {
+  transform: translateY(-7px);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.gallery-card p {
+  padding: 15px;
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: 17px;
+}
+
+/* PROJECTS */
+
+.projects {
+  background: #fff7f2;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.project-card {
+  background: white;
+  padding: 30px 22px;
+  border-radius: 15px;
+  box-shadow: 0 7px 25px rgba(80,50,40,.05);
+}
+
+.project-card h3 {
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+
+.project-card p {
+  color: #8b7a73;
+  font-size: 13px;
+}
+
+/* SKILLS */
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.skill {
+  padding: 11px 20px;
+  border-radius: 30px;
+  background: var(--pink);
+  font-size: 13px;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #f5e3dc;
+  text-align: center;
+}
+
+.contact p {
+  font-size: 14px;
+  margin: 12px auto 28px;
+  max-width: 450px;
+  color: #806c64;
+}
+
+.contact-icons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 13px 23px;
+  border-radius: 35px;
+  color: var(--brown);
+  font-size: 14px;
+  font-weight: 600;
+  transition: .3s;
+  box-shadow: 0 5px 15px rgba(80,50,40,.06);
+}
+
+.contact-link:hover {
+  transform: translateY(-5px);
+  background: var(--brown);
+  color: white;
+}
+
+.contact-link svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+
+/* FOOTER */
+
+footer {
+  background: #795b52;
+  color: white;
+  padding: 23px;
+  text-align: center;
+  font-size: 12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 768px) {
+  header {
+    padding: 15px 6%;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: var(--cream);
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+    box-shadow: 0 8px 15px rgba(0,0,0,.05);
+  }
+
+  nav.active {
+    display: flex;
+  }
+
+  section {
+    padding: 70px 7%;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding-top: 60px;
+  }
+
+  .hero-photo {
+    flex: auto;
+  }
+
+  .hero-photo img {
+    width: 240px;
+    height: 290px;
+  }
+
+  .hero p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .gallery-grid,
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-card img {
+    height: 260px;
+  }
+
+  .section-title h2 {
+    font-size: 29px;
+  }
 }
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="logo">Dhia.</div>
- <nav>
-  <a href="#about">About</a>
-  <a href="#gallery">Gallery</a>
-  <a href="#project">Project</a>
-  <a href="#contact">Contact</a>
- </nav>
+  <a href="#home" class="logo">Dhia.</a>
+
+  <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+  <nav id="navbar">
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#gallery" onclick="closeMenu()">Gallery</a>
+    <a href="#projects" onclick="closeMenu()">Project</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </nav>
 </header>
 
-<div class="hero">
- <small>WELCOME TO MY PORTFOLIO</small>
- <h1>Hi, I'm<br>Dhia Atika Nesha.</h1>
- <p>
- Welcome to my creative space. I love exploring
- creativity through graphic design, photography,
- multimedia, and visual storytelling.
- </p>
- <a class="btn" href="#about">Discover More ♡</a>
-</div>
+<!-- HOME -->
 
-<section id="about">
- <div class="heading">
-  <small>GET TO KNOW ME</small>
-  <h2>About Me</h2>
- </div>
- <div class="about">
-  <p>
-   Hello! I'm Dhia Atika Nesha.
-   I am someone who loves creativity,
-   art, design, and visual expression.
-   This portfolio is a collection of my
-   creative journey, ideas, and projects.
-  </p>
- </div>
+<section class="hero" id="home">
+  <div class="hero-text">
+    <div class="small">WELCOME TO MY PORTFOLIO</div>
+
+    <h1>Hello, I'm<br><span>Dhia Atika Nesha</span></h1>
+
+    <p>
+      Welcome to my creative space! I love exploring
+      graphic design, photography, and multimedia.
+      Here is a little collection of my creativity
+      and the things I love.
+    </p>
+
+    <a href="#gallery" class="btn">Explore My Work</a>
+  </div>
+
+  <div class="hero-photo">
+    <img
+      src="IMG-20261202-WA0012.jpg"
+      alt="Foto profil Dhia Atika Nesha"
+    >
+  </div>
 </section>
+
+<!-- ABOUT -->
+
+<section class="about" id="about">
+  <div class="section-title">
+    <span>GET TO KNOW ME</span>
+    <h2>About Me</h2>
+  </div>
+
+  <div class="about-content">
+    <p>
+      Hello! My name is Dhia Atika Nesha.
+      I am someone who loves creativity, art,
+      and visual communication. I enjoy exploring
+      graphic design, photography, and multimedia.
+      This website is a place where I share my
+      creative projects, interests, and personal journey.
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
 
 <section id="gallery">
- <div class="heading">
-  <small>MY MEMORIES</small>
-  <h2>My Gallery</h2>
- </div>
- 
-<div class="gallery">
-  <img src="IMG-20261202-WA0007.jpg" alt="Ocean Photography">
-  <img src="IMG-20261202-WA0009.jpg" alt="Love Stitch Design">
-  <img src="IMG-20261202-WA0011.jpg" alt="UMKM Lokal Design">
-</div>
+  <div class="section-title">
+    <span>MY CREATIVE COLLECTION</span>
+    <h2>My Gallery</h2>
+  </div>
 
- </div>
+  <div class="gallery-grid">
+
+    <div class="gallery-card">
+      <img
+        src="IMG-20261202-WA0007.jpg"
+        alt="Photography"
+      >
+      <p>Photography</p>
+    </div>
+
+    <div class="gallery-card">
+      <img
+        src="IMG-20261202-WA0009.jpg"
+        alt="Love Stitch Design"
+      >
+      <p>Love Stitch Design</p>
+    </div>
+
+    <div class="gallery-card">
+      <img
+        src="IMG-20261202-WA0011.jpg"
+        alt="UMKM Lokal Design"
+      >
+      <p>UMKM Lokal</p>
+    </div>
+
+  </div>
 </section>
 
-<section id="project">
- <div class="heading">
-  <small>WHAT I LOVE TO DO</small>
-  <h2>My Creative World</h2>
- </div>
- <div class="project">
-  <h3>Graphic Design</h3>
-  <p>Exploring colors, layouts, and visual communication.</p>
- </div>
- <div class="project">
-  <h3>Photography</h3>
-  <p>Capturing beautiful moments through my perspective.</p>
- </div>
- <div class="project">
-  <h3>Multimedia</h3>
-  <p>Combining creativity, technology, and storytelling.</p>
- </div>
+<!-- PROJECT -->
+
+<section class="projects" id="projects">
+  <div class="section-title">
+    <span>WHAT I LOVE TO DO</span>
+    <h2>My Creative World</h2>
+  </div>
+
+  <div class="project-grid">
+
+    <div class="project-card">
+      <h3>Graphic Design</h3>
+      <p>
+        Exploring colors, layouts, and visual communication.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Photography</h3>
+      <p>
+        Capturing beautiful moments through my perspective.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Multimedia</h3>
+      <p>
+        Combining creativity, technology, and storytelling.
+      </p>
+    </div>
+
+  </div>
 </section>
 
-<section>
- <div class="heading">
-  <small>MY INTERESTS</small>
-  <h2>Creative Skills</h2>
- </div>
- <div class="skills">
-  <span>Graphic Design</span>
-  <span>Photography</span>
-  <span>Creativity</span>
-  <span>Multimedia</span>
-  <span>Visual Storytelling</span>
- </div>
+<!-- SKILLS -->
+
+<section id="skills">
+  <div class="section-title">
+    <span>MY INTERESTS</span>
+    <h2>Creative Skills</h2>
+  </div>
+
+  <div class="skills-list">
+    <span class="skill">Graphic Design</span>
+    <span class="skill">Photography</span>
+    <span class="skill">Multimedia</span>
+  </div>
 </section>
+
+<!-- CONTACT -->
 
 <section class="contact" id="contact">
- <div class="heading">
-  <small>LET'S CONNECT</small>
-  <h2>Thank You!</h2>
- </div>
- <p>Thank you for visiting my little creative space.</p>
- <p>Made with ♡ by Dhia Atika Nesha</p>
+  <div class="section-title">
+    <span>LET'S CONNECT</span>
+    <h2>Contact Me</h2>
+  </div>
+
+  <p>
+    Thank you for visiting my little creative space.
+    Feel free to connect with me through my social media!
+  </p>
+
+  <div class="contact-icons">
+
+    <!-- WHATSAPP -->
+    <a
+      class="contact-link"
+      href="https://wa.me/6283803562248"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contact Dhia on WhatsApp"
+    >
+      <svg viewBox="0 0 24 24">
+        <path d="M12.04 2C6.58 2 2.14 6.43 2.14 11.89c0 1.75.46 3.45 1.34 4.95L2 22l5.3-1.39a9.9 9.9 0 0 0 4.74 1.2h.01c5.46 0 9.9-4.44 9.9-9.9A9.84 9.84 0 0 0 12.04 2zm0 18.12h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.15.83.84-3.07-.2-.32a8.15 8.15 0 1 1 7 3.89zm4.48-6.11c-.25-.13-1.48-.73-1.71-.81-.23-.08-.4-.13-.56.13-.17.25-.65.81-.8.98-.15.17-.29.19-.54.06-.25-.13-1.06-.39-2.02-1.24-.75-.67-1.25-1.5-1.4-1.75-.14-.25-.01-.39.11-.52.12-.11.25-.29.37-.44.12-.14.16-.25.25-.42.08-.17.04-.31-.02-.44-.06-.13-.56-1.35-.77-1.85-.2-.48-.41-.41-.56-.42h-.48c-.17 0-.44.06-.67.31-.23.25-.88.86-.88 2.08s.9 2.41 1.02 2.58c.13.17 1.77 2.7 4.29 3.79.6.26 1.07.42 1.43.54.6.19 1.15.16 1.58.1.48-.07 1.48-.6 1.69-1.19.21-.59.21-1.09.15-1.19-.06-.1-.23-.16-.48-.29z"/>
+      </svg>
+      WhatsApp
+    </a>
+
+    <!-- INSTAGRAM -->
+    <a
+      class="contact-link"
+      href="https://www.instagram.com/ceyydesign_/"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Visit Dhia on Instagram"
+    >
+      <svg viewBox="0 0 24 24">
+        <path d="M7 2C4.24 2 2 4.24 2 7v10c0 2.76 2.24 5 5 5h10c2.76 0 5-2.24 5-5V7c0-2.76-2.24-5-5-5H7zm0 2h10c1.66 0 3 1.34 3 3v10c0 1.66-1.34 3-3 3H7c-1.66 0-3-1.34-3-3V7c0-1.66 1.34-3 3-3zm11 1.5a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6z"/>
+      </svg>
+      Instagram
+    </a>
+
+  </div>
 </section>
 
+<!-- FOOTER -->
+
 <footer>
- © 2026 Dhia Atika Nesha. All Rights Reserved.
+  <p>Thank you for visiting my little creative space.</p>
+  <p>Made with ♡ by Dhia Atika Nesha</p>
+  <br>
+  <p>© 2026 Dhia Atika Nesha. All Rights Reserved.</p>
 </footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navbar").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("navbar").classList.remove("active");
+}
+</script>
 
 </body>
 </html>
