@@ -1,0 +1,422 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhia Atika Nesha | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fff8fb;
+    color: #302630;
+}
+
+header {
+    background: #2c202a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    color: #f4a9c8;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #f4a9c8;
+}
+
+.hero {
+    min-height: 85vh;
+    padding: 70px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.hero-text {
+    flex: 1;
+    min-width: 250px;
+}
+
+.hero-text small {
+    color: #c66d96;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 58px);
+    margin: 20px 0;
+}
+
+.hero h1 span {
+    color: #cf79a0;
+}
+
+.hero p {
+    color: #766b75;
+    line-height: 1.8;
+    max-width: 500px;
+}
+
+.btn {
+    display: inline-block;
+    background: #cf79a0;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    margin-top: 25px;
+}
+
+.btn:hover {
+    background: #a94f78;
+}
+
+.profile {
+    width: 270px;
+    height: 320px;
+    background: #f4dce7;
+    border-radius: 25px;
+    overflow: hidden;
+    margin: auto;
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+section {
+    padding: 75px 10%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #392b37;
+}
+
+.section-title p {
+    color: #9a8290;
+    margin-top: 10px;
+}
+
+.about {
+    background: white;
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.9;
+    color: #766b75;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill {
+    background: white;
+    padding: 18px 30px;
+    border-radius: 15px;
+    color: #b45e84;
+    box-shadow: 0 5px 15px #0000000d;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #00000010;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    background: #f4dce7;
+}
+
+.card-content {
+    padding: 22px;
+}
+
+.card h3 {
+    color: #bd638b;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #766b75;
+    line-height: 1.7;
+    font-size: 14px;
+}
+
+.gallery {
+    background: white;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    background: #f4dce7;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    margin: 15px;
+    color: #766b75;
+}
+
+footer {
+    background: #2c202a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .profile {
+        width: 230px;
+        height: 280px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Dhia's Portfolio</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section class="hero" id="home">
+
+    <div class="hero-text">
+        <small>WELCOME TO MY PORTFOLIO</small>
+
+        <h1>Hello, I'm <span>Dhia Atika Nesha</span></h1>
+
+        <p>
+            Selamat datang di website portofolio saya.
+            Saya adalah seorang pelajar yang memiliki
+            ketertarikan dalam dunia desain, seni visual,
+            dan kreativitas.
+        </p>
+
+        <a href="#projects" class="btn">Explore My Work</a>
+    </div>
+
+    <div class="profile">
+        <img src="foto-profil.jpg" alt="Foto Profil">
+    </div>
+
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+
+    <div class="section-title">
+        <h2>About Me</h2>
+        <p>Get to know me better</p>
+    </div>
+
+    <p>
+        Halo! Nama saya Dhia Atika Nesha.
+        Saya merupakan pelajar yang tertarik dengan
+        bidang desain grafis dan dunia kreatif.
+        Saya senang membuat desain, mengeksplorasi
+        ide baru, dan mengembangkan kemampuan
+        melalui berbagai proyek kreatif.
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+
+    <div class="section-title">
+        <h2>My Skills</h2>
+        <p>What I can do</p>
+    </div>
+
+    <div class="skills">
+        <div class="skill">Graphic Design</div>
+        <div class="skill">Editing</div>
+        <div class="skill">Photography</div>
+    </div>
+
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+
+    <div class="section-title">
+        <h2>My Projects</h2>
+        <p>Creative works and design projects</p>
+    </div>
+
+    <div class="projects">
+
+        <div class="card">
+            <img src="crepe-roll-cake.jpg" alt="Crepe Roll Cake">
+
+            <div class="card-content">
+                <h3>Crepe Roll Cake</h3>
+                <p>
+                    Proyek desain identitas visual untuk
+                    brand makanan Crepe Roll Cake dengan
+                    konsep modern, minimalis, elegan,
+                    dan manis.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="love-stitch.jpg" alt="Love Stitch">
+
+            <div class="card-content">
+                <h3>Love Stitch</h3>
+                <p>
+                    Proyek desain branding yang meliputi
+                    banner, kemasan produk, dan apron
+                    dengan perpaduan warna hangat.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+
+    <div class="section-title">
+        <h2>My Gallery</h2>
+        <p>A collection of my moments and works</p>
+    </div>
+
+    <div class="gallery-grid">
+        <img src="foto1.jpg" alt="Gallery 1">
+        <img src="foto2.jpg" alt="Gallery 2">
+        <img src="foto3.jpg" alt="Gallery 3">
+        <img src="foto4.jpg" alt="Gallery 4">
+    </div>
+
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+
+    <div class="section-title">
+        <h2>Contact Me</h2>
+        <p>Let's connect with me!</p>
+    </div>
+
+    <p>Instagram: @ceyydesign_</p>
+    <p>WhatsApp: 0838-0356-2248</p>
+
+    <a href="https://www.instagram.com/ceyydesign_/"
+       target="_blank" class="btn">
+       Instagram
+    </a>
+
+    <a href="https://wa.me/6283803562248"
+       target="_blank" class="btn">
+       WhatsApp
+    </a>
+
+</section>
+
+<footer>
+    © 2026 Dhia Atika Nesha | Personal Portfolio
+</footer>
+
+</body>
+</html>
